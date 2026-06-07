@@ -1,0 +1,10 @@
+.title{
+    font-size: 4rem !important; /* Default for mobile */
+    font-weight: 600;
+    line-height: 1.2;
+}
+@media (max-width: 768px) {
+    .title {
+        font-size: 3rem !important; /* For tablets and above */
+    }
+}
